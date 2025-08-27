@@ -1,0 +1,28 @@
+{
+  "name": "top-express-testing",
+  "version": "1.0.0",
+  "description": "top testing routes and controller",
+  "homepage": "https://github.com/haip1290/top-express-testing#readme",
+  "bugs": {
+    "url": "https://github.com/haip1290/top-express-testing/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haip1290/top-express-testing.git"
+  },
+  "license": "ISC",
+  "author": "haipt1290",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.0.5",
+    "supertest": "^7.1.4"
+  }
+}
